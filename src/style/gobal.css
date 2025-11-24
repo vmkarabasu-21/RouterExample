@@ -1,0 +1,18 @@
+*{
+    padding: 0;margin: 0;
+}
+.nar-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 75px;
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+.rigth{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 30%;
+}
